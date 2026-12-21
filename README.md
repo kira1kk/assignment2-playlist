@@ -1,4 +1,4 @@
-git pu## What the program does  
+## What the program does  
 The program simulates the work of an easy music app. It stores information about artists and songs, allows to organize them in playlist, play and like each song. It also presents such information as the most played song and total duration of a playlist.
 
 ## How to compile and run
